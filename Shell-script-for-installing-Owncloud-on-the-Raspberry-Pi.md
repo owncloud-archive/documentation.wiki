@@ -1,0 +1,3 @@
+"Shell script for installing and updating Owncloud on the Raspberry Pi. The script either performs a new installation of the newest Owncloud release or, if already installed, performs an upgrade to the newest release. When doing a new installation, you can choose between the Apache 2 or the NGiNX webserver." 
+
+[ Shell script for installing Owncloud on the Raspberry Pi](https://github.com/petrockblog/OwncloudPie)
