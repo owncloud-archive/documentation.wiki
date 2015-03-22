@@ -1,1 +1,1 @@
-Welcome to the documentation wiki! This is the place to share ownCloud tips, tricks, and edge cases.
+Welcome to the ownCloud documentation wiki! This is the place to share ownCloud tips, tricks, and edge cases. All you need is a Github account; you don't need to learn Sphinx/rst markup or Git. Thank you for your contributions!
