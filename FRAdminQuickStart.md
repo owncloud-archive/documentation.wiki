@@ -29,7 +29,29 @@ Pour configurer l'adresse courriel de votre utilisateur, une fois identifié, al
  * **Lors de la création d'un utilisateur, avez-vous rappelé qu'il doit s'identifier et spećifier son courriel?** **(#)** - l'administrateur ne peut pas spécifier ou changer l'adresse courriel d'un utilisateur, c'est un e caractéristique d'ownCloud
  * **Avez-vous vérifié que les envois de courriels de notifications fonctionnent bien ?** **(#)** Pour indiquer à ownCloud quelle méthode utiliser pour l'envois des courriels de notification, la configuration se trouve sous le menu **Administration**, dans la section **Serveur mail**. Si c'est fonctionnel, lorsque vous cliquez **Envoyer un e-email** un courriel ayant pour objet ** tester les paramètres d'e-mail** devrait apparaître dans le compte courriel correspondant à votre profil ownCloud. Si ce n'est pas le cas, contactez votre fournisseur ownCloud
 
-## Archivage automatique de fichiers
+## Archivage automatique et récupération de fichiers (contrôle de versions)
+(source: [ownCloud User Manual | Version Control](https://doc.owncloud.org/server/7.0/user_manual/files/versioncontrol.html))
+
+ownCloud propose une gestion simple des versions des révisions de vos fichiers. Cette gestion crée des sauvegardes de fichiers qui sont accessibles via l'interface web. L'historique du fichier où permet de restaurer un fichier à une version précédente. 
+
+Pour restaurer une version spécifique d'un fichier, placez votre curseur sur un fichier et cliquez sur le lien **Versions**. Si une version est disponible, vous devriez voir une liste.
+
+En cliquant sur **Restaurer** vis-à-vis de toute version, le fichier correspondant remplacera la dernière version.
+
+Les anciennes versions expirent automatiquement afin toujours garder plus de 50% de l'espace disponible consacré aux utilisateurs. Chaque fois qu'un fichier change, ses versions antérieures sont ajustées selon ces règles:
+
+* Pour la première seconde ownCloud garde une seule version
+* Pour les 10 premières secondes ownCloud garde une version toutes les 2 secondes
+* Pour la première minute ownCloud garde une version toutes les 10 secondes
+* Pendant la première heure ownCloud maintient une seule version chaque minute
+* Pour les 24 premières heures ownCloud garde une version toutes les heures
+* Pour les 30 premiers jours ownCloud garde une version tous les jours
+* Après les 30 premiers jours ownCloud garde une version chaque semaine
+
+Si les versions stockées dépassent 50% de l'espace disponible aux utilisateurs, ownCloud supprime les versions les plus anciennes jusqu'à ce qu'il respecte de nouveau la limite de l'espace disque.
+
+**Attention:** l'archivage n'est pas l'équivalent de copies de sécurité.
+
 ## Partages de fichiers
 ## Partage de calendriers
 ## Partage de carnets d'adresses
