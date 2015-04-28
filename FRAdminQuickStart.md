@@ -1,0 +1,1 @@
+# Guide de démarrage rapide de l'administrateur ownCloud
