@@ -53,6 +53,60 @@ Si les versions stockées dépassent 50% de l'espace disponible aux utilisateurs
 **Attention:** l'archivage n'est pas l'équivalent de copies de sécurité.
 
 ## Partages de fichiers
-## Partage de calendriers
-## Partage de carnets d'adresses
-## Partage de listes (ToDo)
+**Notes**
+
+* Le client de synchronisation ne permet pas d'avoir plusieurs profils/serveurs sur une seule installation
+* Il est aussi possible d'[utiliser l'accès WebDAV pour accéder aux fichiers directement](https://doc.owncloud.org/server/7.0/user_manual/files/files.html), sans synchronisation
+* La synchronisation de milliers de fichiers de petite taille (par exemple: site web) peut prendre beaucoup de temps. Si vous avez un grand volume de données à synchroniser initialement, contactez votre fournisseur ownCloud pour explorer d'autres options plus rapides (SFTP, rsync, etc.)
+
+### GNU/Linux
+La dernière version du logiciel de synchronisation de fichiers (1.8.0 au moment d'écrire ces lignes) [est disponible sur le site du projet ownCloud](https://owncloud.org/install/) (sous **2 > Desktop clients**).
+
+Le projet ownCloud suggère **de ne pas utiliser les paquets disponibles dans votre distribution GNU/Linux**, cependant, ils sont disponibles comme suit:
+
+* **Debian**: version 1.5 pour Debian 7 (paquet: **owncloud-client** dans Wheezy-backports), version 17 pour Debian 8 (paquet: **owncloud-client** dans les dépôt standards) 
+* **Ubuntu** le projet ownCloud avait demandé de retirer les paquets d'Ubuntu pour éviter d'utiliser des versions dépassées 
+
+### Windows / Mac OSX
+La dernière version du logiciel de synchronisation de fichiers (1.8.0 au moment d'écrire ces lignes) [est disponible sur le site du projet ownCloud](https://owncloud.org/install/) (sous **2 > Desktop clients**).
+
+### Mobile (Android, iOS, Blackberry)
+La dernière version du logiciel de synchronisation de fichiers (1.8.0 au moment d'écrire ces lignes) [est disponible sur le site du projet ownCloud](https://owncloud.org/install/) (sous **2 > Mobile clients**).
+
+* Sur Android, si votre appareil n'a pas accès à Google Play, l'application ownCloud est disponible directement [via F-Droid](https://f-droid.org/repository/browse/?fdid=com.owncloud.android). F-Droid est un gestionnaire d'applications libres Android, [disponible lui aussi pour téléchargement direct](https://f-droid.org/).
+* Sur Android, ces applications libres sont particulièrement utiles:
+ * [CADroid](https://f-droid.org/repository/browse/?fdfilter=davdroid&fdid=at.bitfire.cadroid) pour importer facilement un certificat SSL auto-signé.
+ * D'autres applications ownCloud [sont disponibles sur F-Droid](https://f-droid.org/repository/browse/?fdfilter=owncloud&fdpage=1&page_id=0).
+
+## Partage et accès aux calendriers et carnets d'adresses
+Le partage et l'accès aux calendriers via d'autres applications est possible grâce au protocole CalDAV. Voici quelques exemples de lo
+
+### Mozilla Thunderbird
+Thunderbird est un logiciel libre de courriel pour GNU/Linux, Mac OSX et Windows. 
+
+#### Calendriers
+Pour accéder aux calendriers ownCloud, vous devez ajouter l'extension **Lightning**:
+* Sur GNU/Linux (**attention**, utilisez toujours ces paquets, pas une installation manuelle directe de l'extension):
+ * Sur Debian, installez le paquet **iceowl-extension** (nom donné à **Lightning** sous Debian)
+ * Sur Ubuntu et ses dérivées, installez le paquet **xult-ext-lightning**
+* Sur MacOS et Windows: vous devez obtenir [l'extension Lightning](https://addons.mozilla.org/fr/thunderbird/addon/lightning/) et l'installer manuellement
+
+Thunderbird ne permet pas de choisir un calendrier parmi ceux disponibles dans ownCloud, il faut donc utiliser l'adresse web complète disponible via l'icône **Lien CalDAV** qui ressemble à `https://adresseweb.com/owncloud/remote.php/caldav/calendars/utilisateur/personnel`.
+#### Carnet d'adresses
+Pour accéder à des carnets d'adresses ownCloud, il faut installer l'extension SOGo Connector.
+
+* Sur GNU/Linux (**attention**, utilisez toujours ces paquets, pas une installation manuelle directe de l'extension):
+ * Sur Debian 8, installez le paquet **xul-ext-sogo-connector**
+ * Sur Debian 7, sur Ubuntu et ses dérivées, sur MacOS et sur Windows: vous devez obtenir [l'extension SOGo Connector](http://www.sogo.nu/downloads/frontends.html) et l'installer manuellement
+
+### Mobile
+#### Android
+L'application libre [DAVDroid](https://f-droid.org/repository/browse/?fdid=at.bitfire.davdroid) est particulièrement fiable et bénéficie d'un développement actif. Elle est aussi disponible via Google Play.
+
+* Sur Android, ces applications libres sont particulièrement utiles:
+ * [Anton Widget](https://f-droid.org/repository/browse/?fdfilter=calendar&fdid=de.antonwolf.agendawidget) pour afficher rapidement plusieurs calendriers à votre écran d'accueil
+ * [Calendar Color](https://f-droid.org/repository/browse/?fdfilter=calendar&fdid=ch.ihdg.calendarcolor) pour contrôler les couleurs assignées à chaque calendrier ownCloud
+
+#### iOS
+
+iOS inclût par défaut le support CalDAV (calendriers) et CardDAV (carnet d'adresses). [La documentation ownCloud indique en détail comment configurer ces éléments](https://doc.owncloud.org/server/7.0/user_manual/pim/sync_ios.html).
