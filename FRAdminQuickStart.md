@@ -55,7 +55,7 @@ Si les versions stockées dépassent 50% de l'espace disponible aux utilisateurs
 ## Partages de fichiers
 **Notes**
 
-* Le client de synchronisation ne permet pas d'avoir plusieurs profils/serveurs sur une seule installation
+* Le client de synchronisation sur bureau ne permet pas d'avoir plusieurs profils/serveurs sur une seule installation. La version Android permet d'avoir plusieurs profils et de changer le profils facilement.
 * Il est aussi possible d'[utiliser l'accès WebDAV pour accéder aux fichiers directement](https://doc.owncloud.org/server/7.0/user_manual/files/files.html), sans synchronisation
 * La synchronisation de milliers de fichiers de petite taille (par exemple: site web) peut prendre beaucoup de temps. Si vous avez un grand volume de données à synchroniser initialement, contactez votre fournisseur ownCloud pour explorer d'autres options plus rapides (SFTP, rsync, etc.)
 
