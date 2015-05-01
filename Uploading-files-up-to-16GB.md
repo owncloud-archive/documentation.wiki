@@ -1,3 +1,5 @@
+_Thank you to @shoeper for writing this._
+
 Files bigger than 4 GB should work in php 5.6 (I'll give it a try). It's just confusing why they talk about more than 2 GiB when 4 GiB minus some bytes files do already work in php 5.4.
 
 ***This documents how one can enable big file uploads. When not else mentioned it is for files up to - exactly - 16 GiB.***
