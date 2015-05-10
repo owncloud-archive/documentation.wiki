@@ -34,7 +34,7 @@ echo "deb-src http://packages.dotdeb.org wheezy-php56 all" >> /etc/apt/sources.l
 **And finally we update apt sources and upgrade php by running**
 ```
 apt-get update
-apt-get dist-upgrade
+apt-get full-upgrade (or apt-get dist-upgrade)
 ```
 **Hint:**
 * apt-get upgrade won't work in this case - or at least requires additional parameters.
