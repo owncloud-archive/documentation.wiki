@@ -4,5 +4,6 @@ There are a number of issues that ownCloud admins may encounter when they run an
 https://github.com/owncloud/core/issues/10084
 
 Set PHP default-charset in the .htaccess file when it is not set in the php.ini file #15044
-https://github.com/owncloud/core/issues/15044                
+https://github.com/owncloud/core/issues/15044                       
 Solution was expected in server 8.0.3, but has probably been delayed to server 8.0.4 (?)
+Remove it here when the solution has been confirmed (VincentvgNn 29-05-2015).
