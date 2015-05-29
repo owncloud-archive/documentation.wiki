@@ -5,4 +5,4 @@ https://github.com/owncloud/core/issues/10084
 
 Set PHP default-charset in the .htaccess file when it is not set in the php.ini file #15044
 https://github.com/owncloud/core/issues/15044
-Will be solved in server 8.0.4 ?
+Solution was expected in server 8.0.3, but has probably been delayed to server 8.0.4 (?)
