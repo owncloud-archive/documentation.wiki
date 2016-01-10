@@ -43,6 +43,7 @@ apt-get full-upgrade (or apt-get dist-upgrade)
 * Change `client_max_body_size 16G;` to `client_max_body_size 16400M;` (16MiB more than 16 GiB - totaly 16 * 1025MiB). We have to do this to allow uploads up to exactly 16 GiB because some headers are also send with the upload request counting on the `client_max_body_size`.
 * Add `fastcgi_read_timeout 600;` to nginx' php location block. Default value is `fastcgi_read_timeout 60s;` [1] which may not be enough when ownCloud needs much time to move the file.
 * Point `client_body_temp_path` [5] to some place where you have enough space for the uploaded data. I'd recommend using same partition as for php tmp - not sure if this can't get optimized.
+Note that there probably will be a redundant copy of the uploaded data from the `client_body_temp_path` to the [`upload_tmp_dir`](https://secure.php.net/manual/en/ini.core.php#ini.upload-tmp-dir); it doubles the required space to process upload request and requires some additional time.
 * You may also want to tweak your `client_body_buffer_size` [6]. For example to `1048576k` to keep a body with up to 1G in RAM.
 
 ### Configuring PHP
