@@ -4,8 +4,6 @@ Univention Corporate Server
 Subscribers to the ownCloud Enterprise edition can also integrate with
 :abbr:`UCS (Univention Corporate Server)`.
 
-.. _preconfig:
-
 Pre configuration
 ^^^^^^^^^^^^^^^^^
 
@@ -55,9 +53,7 @@ question in the UCR and assign your required value, for example::
 
   ucr set owncloud/user/enabled=1
 
-or via UMC:
-
-.. image:: ../images/ucsint2.png
+or via UMC.
 
 
 Installation
@@ -93,11 +89,8 @@ If you decided to enable every user by default to use ownCloud, simply
 open up http://myserver.com/owncloud/ and log in with your LDAP
 credentials and enjoy.
 
-If you did not, go to the UMC and enable the users who shall have access
-(see picture below). Then, login at http://myserver.com/owncloud/ with
+If you did not, go to the UMC and enable the users who shall have access. Then, login at http://myserver.com/owncloud/ with
 your LDAP credentials.
-
-.. image:: ../images/ucsint1.png
 
 Updating users can also be done by the script
 :file:`/usr/share/owncloud/update-users.sh` . It takes the following UCR
@@ -109,11 +102,7 @@ Groups
 """"""
 
 Groups can be
-enabled and disabled via UCM as shown in the screen shot below.
-
-.. image:: ../images/ucsint.png
-
-Another way to enable or disable groups is to use the script
+enabled and disabled via UCM. Another way to enable or disable groups is to use the script
 :file:`/usr/share/owncloud/update-groups.sh`. Currently, it takes an argument
 which can be 1=enable groups or 0=disable groups. The filter applied is
 taken from the UCR variable **owncloud/join/groups/filter**. If it is
