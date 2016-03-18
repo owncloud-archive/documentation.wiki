@@ -3,7 +3,7 @@ Welcome to the ownCloud documentation wiki! This is the place to share ownCloud 
 # Weberver configurations
 
 - [NGINX-Configuration](../NGINX-Configuration)
-- [Large file uploads (16GB with nginx](../Uploading-files-up-to-16GB)
+- [Large file uploads (16GB with nginx)](../Uploading-files-up-to-16GB)
 - [Univention Corporate Server](../UCS-Installation)
 - [Alternate Web servers](../Alternate-Web-server-notes)
 
