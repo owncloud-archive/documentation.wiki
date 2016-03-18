@@ -2,7 +2,7 @@ Univention Corporate Server
 ---------------------------
 
 Subscribers to the ownCloud Enterprise edition can also integrate with
-:abbr:`UCS (Univention Corporate Server)`.
+`UCS (Univention Corporate Server)`.
 
 Pre configuration
 ^^^^^^^^^^^^^^^^^
@@ -78,7 +78,7 @@ ownCloud settings.
 
 In the installation process a virtual host is set up (Apache is required
 therefore). If you want to modify the settings, edit
-:file:`/etc/apache2/sites-available/owncloud` and restart the Web server. You
+``/etc/apache2/sites-available/owncloud`` and restart the Web server. You
 might want to do it to enable HTTPS connections. Besides that, you can edit the
 **.htaccess-File in /var/www/owncloud/**. In the latter file the
 PHP limits for file transfer are also specified.
@@ -93,7 +93,7 @@ If you did not, go to the UMC and enable the users who shall have access. Then, 
 your LDAP credentials.
 
 Updating users can also be done by the script
-:file:`/usr/share/owncloud/update-users.sh` . It takes the following UCR
+``/usr/share/owncloud/update-users.sh`` . It takes the following UCR
 variables as parameters: **owncloud/user/enabled** for enabling or disabling,
 **owncloud/user/quota** as the Quota value and **owncloud/join/users/filter** as
 LDAP filter to select the users to update.
@@ -103,12 +103,11 @@ Groups
 
 Groups can be
 enabled and disabled via UCM. Another way to enable or disable groups is to use the script
-:file:`/usr/share/owncloud/update-groups.sh`. Currently, it takes an argument
+``/usr/share/owncloud/update-groups.sh``. Currently, it takes an argument
 which can be 1=enable groups or 0=disable groups. The filter applied is
 taken from the UCR variable **owncloud/join/groups/filter**. If it is
 empty, a message will be displayed.
 
 
 .. _from our website: https://owncloud.com/download
-
-w.. _from the UCS App Center: https://www.univention.com/products/univention-app-center/app-catalog/
+.. _from the UCS App Center: https://www.univention.com/products/univention-app-center/app-catalog/
