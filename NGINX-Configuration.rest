@@ -16,7 +16,7 @@ Nginx Configuration
    However, each ``add_header`` statement must be written in a single line to prevent 
    connection problems with sync clients.
 
-The following example assumes that your ownCloud is installed in your webroot. If you're using a subfolder you need to adjust the configuration accordingly.
+The following examples assumes that your ownCloud is installed in your webroot. If you're using a subfolder you need to adjust the configuration accordingly.
 
 - `ownCloud 8.x nginx config <../ownCloud-8.x-nginx-config>`_
 - `ownCloud 9.x nginx config <../ownCloud-9.x-nginx-config>`_
