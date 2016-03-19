@@ -29,12 +29,12 @@ The following config should be used when ownCloud is placed in the webroot of yo
     ssl_certificate_key /etc/ssl/nginx/cloud.example.com.key;
 
     # Add headers to serve security related headers
-    add_header Strict-Transport-Security "max-age=15768000; includeSubDomains; preload;";
+    # Before enabling Strict-Transport-Security headers please into this topic first.
+    # add_header Strict-Transport-Security "max-age=15768000; includeSubDomains; preload;";
     add_header X-Content-Type-Options nosniff;
     add_header X-Frame-Options "SAMEORIGIN";
     add_header X-XSS-Protection "1; mode=block";
     add_header X-Robots-Tag none;
-    add_header X-Download-Options noopen;
 
     # Path to the root of your installation
     root /var/www/owncloud/;
@@ -100,13 +100,12 @@ The following config should be used when ownCloud is placed in the webroot of yo
     location ~* \.(?:css|js)$ {
       add_header Cache-Control "public, max-age=7200";
       # Add headers to serve security related headers
-      # Before enabling Strict-Transport-Security headers please read
+      # Before enabling Strict-Transport-Security headers please into this topic first.
       # add_header Strict-Transport-Security "max-age=15768000; includeSubDomains; preload;";
       add_header X-Content-Type-Options nosniff;
       add_header X-Frame-Options "SAMEORIGIN";
       add_header X-XSS-Protection "1; mode=block";
       add_header X-Robots-Tag none;
-      add_header X-Download-Options noopen;
       # Optional: Don't log access to assets
       access_log off;
     }
@@ -124,6 +123,11 @@ The following config should be used when ownCloud is placed within a subdir of y
 
 ::   
 
+  upstream php-handler {
+    server 127.0.0.1:9000;
+    #server unix:/var/run/php5-fpm.sock;
+  }
+
   server {
       listen 80;
       server_name example.com;
@@ -139,7 +143,8 @@ The following config should be used when ownCloud is placed within a subdir of y
       ssl_certificate_key /etc/ssl/nginx/cloud.example.com.key;
   
       # Add headers to serve security related headers
-      add_header Strict-Transport-Security "max-age=0; includeSubDomains; preload;";
+      # Before enabling Strict-Transport-Security headers please into this topic first.
+      # add_header Strict-Transport-Security "max-age=0; includeSubDomains; preload;";
       add_header X-Content-Type-Options nosniff;
       add_header X-Frame-Options "SAMEORIGIN";
       add_header X-XSS-Protection "1; mode=block";
@@ -182,11 +187,13 @@ The following config should be used when ownCloud is placed within a subdir of y
   
           rewrite ^/owncloud/core/doc/([^\/]+)(?:$|/) /owncloud/core/doc/$1/index.html;
   
-          # The following rules are only needed with webfinger
-          rewrite ^/.well-known/host-meta /owncloud/public.php?service=host-meta last;
-          rewrite ^/.well-known/host-meta.json /owncloud/public.php?service=host-meta-json last;
           rewrite ^/.well-known/carddav /owncloud/remote.php/carddav/ redirect;
           rewrite ^/.well-known/caldav /owncloud/remote.php/caldav/ redirect;
+
+          # The following 2 rules are only needed for the user_webfinger app.
+          # Uncomment it if you're planning to use this app.
+          #rewrite ^/.well-known/host-meta /owncloud/public.php?service=host-meta last;
+          #rewrite ^/.well-known/host-meta.json /owncloud/public.php?service=host-meta-json last;
   
           try_files $uri $uri/ /owncloud/index.php;
   
@@ -196,14 +203,30 @@ The following config should be used when ownCloud is placed within a subdir of y
               fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
               fastcgi_param PATH_INFO $fastcgi_path_info;
               fastcgi_param HTTPS on;
-              fastcgi_pass unix:/var/run/php5-fpm.sock;
+              fastcgi_param modHeadersAvailable true; #Avoid sending the security headers twice
+              fastcgi_pass php-handler;
+              fastcgi_intercept_errors on;
           }
   
-          # Optional: set long EXPIRES header on static assets
-          location ~* \.(?:jpg|jpeg|gif|bmp|ico|png|css|js|swf)$ {
-              expires 30d;
+          # Adding the cache control header for js and css files
+          # Make sure it is BELOW the location ~ \.php(?:$|/) { block
+          location ~* \.(?:css|js)$ {
+              add_header Cache-Control "public, max-age=7200";
+              # Add headers to serve security related headers
+              # Before enabling Strict-Transport-Security headers please into this topic first.
+              # add_header Strict-Transport-Security "max-age=15768000; includeSubDomains; preload;";
+              add_header X-Content-Type-Options nosniff;
+              add_header X-Frame-Options "SAMEORIGIN";
+              add_header X-XSS-Protection "1; mode=block";
+              add_header X-Robots-Tag none;
+              add_header X-Download-Options noopen;
               # Optional: Don't log access to assets
               access_log off;
+          }
+
+          # Optional: Don't log access to other assets
+          location ~* \.(?:jpg|jpeg|gif|bmp|ico|png|swf)$ {
+            access_log off;
           }
       }
   }
