@@ -187,7 +187,11 @@ The following config should be used when ownCloud is placed within a subdir of y
           error_page 403 /owncloud/core/templates/403.php;
           error_page 404 /owncloud/core/templates/404.php;
   
-          location ~ ^/owncloud/(?:\.htaccess|data|config|db_structure\.xml|README) {
+          location ~ ^/owncloud/(build|tests|config|lib|3rdparty|templates|data)/ {
+              deny all;
+          }
+
+          location ~ ^/owncloud/(?:\.|autotest|occ|issue|indie|db_|console) {
               deny all;
           }
   
