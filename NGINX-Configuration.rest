@@ -16,6 +16,8 @@ Nginx Configuration
    However, each ``add_header`` statement must be written in a single line to prevent 
    connection problems with sync clients.
 
+Example configs
+
 - `ownCloud 8.x nginx config <ownCloud-8.x-nginx-config>`_
 - `ownCloud 9.x nginx config <ownCloud-9.x-nginx-config>`_
 
