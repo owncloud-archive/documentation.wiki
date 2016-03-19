@@ -79,7 +79,7 @@ The following config should be used when ownCloud is placed in the webroot of yo
       location / {
 
           rewrite ^/remote/(.*) /remote.php last;
-          rewrite ^/core/doc/([^\/]+)(?:$|/) /core/doc/$1/index.html;
+          rewrite ^(/core/doc/[^\/]+/)$ $1/index.html;
 
           try_files $uri $uri/ =404;
       }
