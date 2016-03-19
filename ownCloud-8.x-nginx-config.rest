@@ -121,7 +121,7 @@ ownCloud in a subdir of nginx
 
 The following config should be used when ownCloud is placed within a subdir of your nginx installation.
 
-.. note: This config is currently untested
+.. note:: This config is currently untested
 
 ::   
 
