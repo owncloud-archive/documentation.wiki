@@ -195,10 +195,7 @@ The following config should be used when ownCloud is placed within a subdir of y
               deny all;
           }
   
-          rewrite ^/owncloud/caldav(.*)$ /owncloud/remote.php/caldav$1 redirect;
-          rewrite ^/owncloud/carddav(.*)$ /owncloud/remote.php/carddav$1 redirect;
-          rewrite ^/owncloud/webdav(.*)$ /owncloud/remote.php/webdav$1 redirect;
-  
+          rewrite ^/owncloud/remote/(.*) /owncloud/remote.php last;
           rewrite ^/owncloud/core/doc/([^\/]+)(?:$|/) /owncloud/core/doc/$1/index.html;
  
           try_files $uri $uri/ /owncloud/index.php;
