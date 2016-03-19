@@ -155,6 +155,14 @@ The following config should be used when ownCloud is placed within a subdir of y
       # Path to the root of your website (one level above owncloud folder)
       root /var/www;
   
+      rewrite ^/.well-known/carddav /owncloud/remote.php/carddav/ redirect;
+      rewrite ^/.well-known/caldav /owncloud/remote.php/caldav/ redirect;
+
+      # The following 2 rules are only needed for the user_webfinger app.
+      # Uncomment it if you're planning to use this app.
+      #rewrite ^/.well-known/host-meta /owncloud/public.php?service=host-meta last;
+      #rewrite ^/.well-known/host-meta.json /owncloud/public.php?service=host-meta-json last;
+
       location = /robots.txt {
           allow all;
           log_not_found off;
@@ -188,15 +196,7 @@ The following config should be used when ownCloud is placed within a subdir of y
           rewrite ^/owncloud/webdav(.*)$ /owncloud/remote.php/webdav$1 redirect;
   
           rewrite ^/owncloud/core/doc/([^\/]+)(?:$|/) /owncloud/core/doc/$1/index.html;
-  
-          rewrite ^/.well-known/carddav /owncloud/remote.php/carddav/ redirect;
-          rewrite ^/.well-known/caldav /owncloud/remote.php/caldav/ redirect;
-
-          # The following 2 rules are only needed for the user_webfinger app.
-          # Uncomment it if you're planning to use this app.
-          #rewrite ^/.well-known/host-meta /owncloud/public.php?service=host-meta last;
-          #rewrite ^/.well-known/host-meta.json /owncloud/public.php?service=host-meta-json last;
-  
+ 
           try_files $uri $uri/ /owncloud/index.php;
   
           location ~ \.php(?:$|/) {
