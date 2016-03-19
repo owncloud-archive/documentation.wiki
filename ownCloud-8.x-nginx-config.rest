@@ -198,7 +198,7 @@ The following config should be used when ownCloud is placed within a subdir of y
           rewrite ^/owncloud/remote/(.*) /owncloud/remote.php last;
           rewrite ^/owncloud/core/doc/([^\/]+)(?:$|/) /owncloud/core/doc/$1/index.html;
  
-          try_files $uri $uri/ /owncloud/index.php;
+          try_files $uri $uri/ =404;
   
           location ~ \.php(?:$|/) {
               fastcgi_split_path_info ^(.+\.php)(/.+)$;
