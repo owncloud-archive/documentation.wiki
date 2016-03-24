@@ -11,14 +11,14 @@ If you have wishes for the documentation please add it [here](Documentation-Wish
 
 Thank you for your contributions!
 
-# Weberver configurations
+# Webserver configurations
 
 - [NGINX-Configuration](NGINX-Configuration)
 - [Large file uploads (16GB with nginx)](Uploading-files-up-to-16GB)
 - [Univention Corporate Server](UCS-Installation)
 - [Notes for alternate Web servers](Alternate-Web-server-notes)
 
-# How-To's
+# How-Tos
 
 - [How to map ownCloud's WebDAV with the built in "Map Network Drive" feature](How-to-map-ownCloud's-WebDAV-with-the-built-in-"Map-Network-Drive"-feature)
 - [Creating WebDAV Mounts on the Linux Command Line](Creating-WebDAV-Mounts-on-the-Linux-Command-Line)
