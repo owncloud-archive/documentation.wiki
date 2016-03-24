@@ -1,6 +1,6 @@
 Shibboleth configurations are extremely variable, depending on your server setup and applications. Use these examples as hints.
 
-See the ownCloud admin manual for your version of ownCloud for more information on Shibboleth `<https://doc.owncloud.org/`_.
+See the ownCloud admin manual for your version of ownCloud for more information on Shibboleth `ownCloud Documentation <https://doc.owncloud.org/>`_
 
 The Gallery app (formerly Pictures) was rewritten for ownCloud 8.2+. This example unblocks Gallery endpoints::
 
