@@ -129,7 +129,7 @@ The following config should be used when ownCloud is placed in the webroot of yo
 ownCloud in a subdir of nginx
 ------------------------------
 
-The following config should be used when ownCloud is placed in the subdir /owncloud of your nginx installation.
+The following config should be used when ownCloud is placed within a subdir of your nginx installation.
 
 ::   
 
