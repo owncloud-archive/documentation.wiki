@@ -1,5 +1,5 @@
 ==========================================
-NGINX config for the ownCloud 8.x branches
+nginx config for the ownCloud 8.x branches
 ==========================================
 
 ownCloud in the webroot of nginx
@@ -40,7 +40,7 @@ The following config should be used when ownCloud is placed in the webroot of yo
       root /var/www/owncloud/;
 
       # set max upload size 
-      client_max_body_size 10G;             
+      client_max_body_size 512M;             
       fastcgi_buffers 64 4K;
 
       # Disable gzip to avoid the removal of the ETag header
@@ -172,7 +172,7 @@ The following config should be used when ownCloud is placed within a subdir of y
       location ^~ /owncloud {
   
           # set max upload size
-          client_max_body_size 10G;
+          client_max_body_size 512M;
           fastcgi_buffers 64 4K;
   
           # Disable gzip to avoid the removal of the ETag header
