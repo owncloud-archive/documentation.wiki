@@ -28,6 +28,9 @@ Thank you for your contributions!
 - [Five Steps to PostgreSQL Performance](http://de.slideshare.net/PGExperts/five-steps-perform2013)
 - [Tuning the autovacuum proceff for tables with huge update workloads (oc_filecache)](http://grokbase.com/t/postgresql/pgsql-admin/103qcpdrpf/tuning-auto-vacuum-for-highly-active-tables#20100323hfs3jtjuaywwufukoqtexkpjti)
 
+- [Contacts app ownCloud 9.0](Using-the-Calendar-App-in-ownCloud-9.0)
+- [Using the Contacts App in ownCloud 9.0](Using-the-Contacts-App-in-ownCloud-9.0)
+
 # Tips & Tricks
 
 - [Running ownCloud on shared hosting](Running-ownCloud-on-shared-hosting)
