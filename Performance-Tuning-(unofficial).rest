@@ -114,7 +114,7 @@ If you want to enable SPDY for Apache please note the `Known Issues
 <https://code.google.com/p/mod-spdy/wiki/KnownIssues>`_ of this module to avoid 
 problems after enabling it.
 
-`<mod-spdy <https://code.google.com/p/mod-spdy/>`_
+`mod-spdy <https://code.google.com/p/mod-spdy/>`_
 
 Apache Tuning
 -------------
