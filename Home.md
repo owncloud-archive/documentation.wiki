@@ -34,3 +34,4 @@ Thank you for your contributions!
 
 - [Running ownCloud on shared hosting](Running-ownCloud-on-shared-hosting)
 - [Connection Timeouts on Desktop Client](Connection-Timeouts-on-Desktop-Client)
+- [Performance-Tuning (unofficial)](Performance-Tuning-(unofficial))
