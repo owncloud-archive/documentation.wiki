@@ -107,14 +107,17 @@ on/off``. If it is on, then add this line to ``php.ini`` to turn it off::
  safe_mode = Off
 
 
-Enable the SPDY / http_v2 protocol
+Enable the SPDY / HTTP/2 protocol
 ----------------------------------
 
 If you want to enable SPDY for Apache please note the `Known Issues 
 <https://code.google.com/p/mod-spdy/wiki/KnownIssues>`_ of this module to avoid 
 problems after enabling it.
 
-`mod-spdy <https://code.google.com/p/mod-spdy/>`_
+`mod_spdy <https://code.google.com/p/mod-spdy/>`_ for Apache 2.2.x
+
+`mod_http2 <https://httpd.apache.org/docs/2.4/mod/mod_http2.html>`_ for Apache 2.4.17 +
+
 
 Apache Tuning
 -------------
@@ -139,12 +142,6 @@ client the following settings are recommended:
 	KeepAlive On
 	KeepAliveTimeout 100
 	MaxKeepAliveRequests 200
-
-mod_gzip
-^^^^^^^^
-
-``mod_gzip`` should be used because it speeds up the transfer of data and 
-helps to free server memory, and HTTP connections are closed faster.
 
 MPM
 ^^^
