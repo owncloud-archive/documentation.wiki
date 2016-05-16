@@ -232,7 +232,7 @@ The following config should be used when ownCloud is placed within a subdir of y
           location ~* \.(?:css|js)$ {
               try_files $uri /owncloud/index.php$uri$is_args$args;
               add_header Cache-Control "public, max-age=7200";
-              # Add headers to serve security related headers
+              # Add headers to serve security related headers  (It is intended to have those duplicated to the ones above)
               # Before enabling Strict-Transport-Security headers please read into this topic first.
               #add_header Strict-Transport-Security "max-age=15768000; includeSubDomains; preload;";
               add_header X-Content-Type-Options nosniff;
