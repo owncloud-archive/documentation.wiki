@@ -6,6 +6,8 @@ nginx config for the ownCloud 9.x branches
 
 Thanks to `@josh4trunks <https://github.com/josh4trunks>`_ for providing / creating this configs.
 
+NOTE: Please create a new issue for discussion at https://github.com/owncloud/documentation/issues before doing any modifications at this config.
+
 ownCloud in the webroot of nginx
 --------------------------------
 
