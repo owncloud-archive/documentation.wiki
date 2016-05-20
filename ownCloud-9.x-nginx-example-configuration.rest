@@ -1,6 +1,6 @@
-==========================================
-nginx config for the ownCloud 9.x branches
-==========================================
+=================================================
+nginx configuration for the ownCloud 9.x branches
+=================================================
 
 .. note:: Some environments might need a ``cgi.fix_pathinfo`` set to ``1`` in their ``php.ini``.
 
