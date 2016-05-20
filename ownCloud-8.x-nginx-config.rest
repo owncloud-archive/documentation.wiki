@@ -95,6 +95,7 @@ The following config should be used when ownCloud is placed in the webroot of yo
           fastcgi_param modHeadersAvailable true; #Avoid sending the security headers twice
           fastcgi_pass php-handler;
           fastcgi_intercept_errors on;
+          fastcgi_request_buffering off;
       }
 
       # Adding the cache control header for js and css files
@@ -211,6 +212,7 @@ The following config should be used when ownCloud is placed within a subdir of y
               fastcgi_param modHeadersAvailable true; #Avoid sending the security headers twice
               fastcgi_pass php-handler;
               fastcgi_intercept_errors on;
+              fastcgi_request_buffering off;
           }
   
           # Adding the cache control header for js and css files
