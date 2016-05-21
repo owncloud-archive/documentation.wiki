@@ -81,7 +81,7 @@ The following config should be used when ownCloud is placed in the webroot of yo
           rewrite ^ /index.php$uri;
       }
   
-      location ~ ^/(?:build|tests|config|lib|3rdparty|templates|data)/ {
+      location ~ ^/(build|tests|config|lib|3rdparty|templates|data)/ {
           deny all;
       }
       location ~ ^/(?:\.|autotest|occ|issue|indie|db_|console) {
@@ -206,7 +206,7 @@ The following config should be used when ownCloud is placed within a subdir of y
               rewrite ^ /owncloud/index.php$uri;
           }
   
-          location ~ ^/owncloud/(?:build|tests|config|lib|3rdparty|templates|data)/ {
+          location ~ ^/owncloud/(build|tests|config|lib|3rdparty|templates|data)/ {
               deny all;
           }
           location ~ ^/owncloud/(?:\.|autotest|occ|issue|indie|db_|console) {
