@@ -18,8 +18,8 @@ nginx Configuration
 
 Example configs
 
-- `ownCloud 8.x nginx config <ownCloud-8.x-nginx-config>`_
-- `ownCloud 9.x nginx config <ownCloud-9.x-nginx-config>`_
+- `ownCloud 8.x nginx config <ownCloud-8.x-nginx-example-configuration>`_
+- `ownCloud 9.x nginx config <ownCloud-9.x-nginx-example-configuration>`_
 
 You can use ownCloud over plain http, but we strongly encourage you to use SSL/TLS to encrypt all of your server traffic, and to protect user's logins and data in transit.
 
