@@ -2,7 +2,7 @@
 nginx configuration for the ownCloud 8.x branches
 =================================================
 
-NOTE: Please create a new issue for discussion at https://github.com/owncloud/documentation/issues before doing any modifications at this config.
+**NOTE: Please create a new issue for discussion at https://github.com/owncloud/documentation/issues before doing any modifications at this config.**
 
 ownCloud in the webroot of nginx
 --------------------------------
