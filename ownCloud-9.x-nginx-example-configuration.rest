@@ -2,11 +2,11 @@
 nginx configuration for the ownCloud 9.x branches
 =================================================
 
-.. note:: Some environments might need a ``cgi.fix_pathinfo`` set to ``1`` in their ``php.ini``.
+**NOTE: Please create a new issue for discussion at** https://github.com/owncloud/documentation/issues **before doing any modifications at this config.**
+
+Some environments might need a ``cgi.fix_pathinfo`` set to ``1`` in their ``php.ini``.
 
 Thanks to `@josh4trunks <https://github.com/josh4trunks>`_ for providing / creating this configs.
-
-NOTE: Please create a new issue for discussion at https://github.com/owncloud/documentation/issues before doing any modifications at this config.
 
 ownCloud in the webroot of nginx
 --------------------------------
