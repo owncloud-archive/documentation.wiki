@@ -1,3 +1,5 @@
+** Please note this is moving back to the ownCloud Server Administration Manual https://doc.owncloud.org/ **
+
 ===================
 nginx Configuration
 ===================
