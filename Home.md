@@ -39,3 +39,4 @@ Thank you for your contributions!
 - [occ on shared hosting](Tips-for-occ-on-shared-hosting)
 - [Connection Timeouts on Desktop Client](Connection-Timeouts-on-Desktop-Client)
 - [Performance-Tuning (unofficial)](Performance-Tuning-(unofficial))
+- [LDAP Tips for Active Directory and openLDAP](LDAP-Tips-for-Active-Directory-and-openLDAP)
