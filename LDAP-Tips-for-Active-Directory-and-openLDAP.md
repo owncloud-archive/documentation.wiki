@@ -1,0 +1,1 @@
+LDAP is complex; please share your ownCloud-related LDAP tips here.
