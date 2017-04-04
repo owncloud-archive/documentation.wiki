@@ -1,7 +1,7 @@
 The Calendar app is under heavy development in 9.0, so howtos go here.
 # Installation
 
-<https://github.com/owncloud/calendar> 
+To install <https://github.com/owncloud/calendar> I think you need to visit https://apps.owncloud.com and download the right version into your OwnCloud Apps directory. Then visit your apps page inside of OwnCloud to enable it. 
 
 # Usage
 Some ad blocker plugins hide the “Share” button for calendars. If the “Share” button is missing, try disabling your ad blocker plugin or add a whitelist-entry for your OwnCloud instance.
