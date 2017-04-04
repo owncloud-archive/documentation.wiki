@@ -12,14 +12,14 @@ Thank you for your contributions!
 
 # Installation tips
 
-- [Manual installation details for multiple distros, ownCloud 9.0 and 9.1] (Manual installation details for multiple distros, ownCloud 9.0 and 9.1)
+- [Manual installation details for multiple distros, ownCloud 9.0 and 9.1](Manual-installation-details-for-multiple-distros,-ownCloud-9.0-and-9.1)
 
 # Webserver configurations
 
 - [Large file uploads (16GB with nginx)](Uploading-files-up-to-16GB)
 - [Univention Corporate Server](UCS-Installation)
 - [Notes for alternate Web servers](Alternate-Web-server-notes)
-- [Shibboleth example configurations](Shibboleth example configurations)
+- [Shibboleth example configurations](Shibboleth-example-configurations)
 
 # How-Tos
 
