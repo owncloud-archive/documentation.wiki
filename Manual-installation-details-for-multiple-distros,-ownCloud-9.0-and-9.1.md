@@ -13,6 +13,7 @@ apt-get install php7.0-zip php7.0-xml php7.0-mbstring
 apt-get install php-apcu (memory caching)
 apt-get install php-redis redis-server (memory caching)
 apt-get install php7.0-ldap (ldap integration)
+apt-get install php-smbclient (external storage)
 
 ```
 
