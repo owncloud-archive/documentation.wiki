@@ -23,7 +23,6 @@ Thank you for your contributions!
 
 # How-Tos
 
-- [How to map ownCloud's WebDAV with the built in "Map Network Drive" feature](How-to-map-ownCloud's-WebDAV-with-the-built-in-"Map-Network-Drive"-feature)
 - [Creating WebDAV Mounts on the Linux Command Line](Creating-WebDAV-Mounts-on-the-Linux-Command-Line)
 - [Using self signed SSL certificates with ownCloud](Using-self-signed-SSL-certificates-with-ownCloud)
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
