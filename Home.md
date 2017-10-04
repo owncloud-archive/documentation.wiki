@@ -10,10 +10,6 @@ If you have wishes for the documentation please add it [here](Documentation-Wish
 
 Thank you for your contributions!
 
-# Installation tips
-
-- [Manual installation details for multiple distros, ownCloud 9.0 and 9.1](Manual-installation-details-for-multiple-distros,-ownCloud-9.0-and-9.1)
-
 # Webserver configurations
 
 - [Large file uploads (16GB with nginx)](Uploading-files-up-to-16GB)
