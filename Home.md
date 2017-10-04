@@ -12,7 +12,6 @@ Thank you for your contributions!
 
 # Webserver configurations
 
-- [Large file uploads (16GB with nginx)](Uploading-files-up-to-16GB)
 - [Univention Corporate Server](UCS-Installation)
 
 # How-Tos
