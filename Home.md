@@ -19,7 +19,6 @@ Thank you for your contributions!
 
 # How-Tos
 
-- [Creating WebDAV Mounts on the Linux Command Line](Creating-WebDAV-Mounts-on-the-Linux-Command-Line)
 - [Using self signed SSL certificates with ownCloud](Using-self-signed-SSL-certificates-with-ownCloud)
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
 - [Five Steps to PostgreSQL Performance](http://de.slideshare.net/PGExperts/five-steps-perform2013)
