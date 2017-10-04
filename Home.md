@@ -22,6 +22,4 @@ Thank you for your contributions!
 
 # Tips & Tricks
 
-- [Running ownCloud on shared hosting](Running-ownCloud-on-shared-hosting)
-- [occ on shared hosting](Tips-for-occ-on-shared-hosting)
 - [Connection Timeouts on Desktop Client](Connection-Timeouts-on-Desktop-Client)
