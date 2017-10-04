@@ -3,12 +3,8 @@ ownCloud documentation wiki
 
 Welcome to the ownCloud documentation wiki!
 
-This is the place to share ownCloud tips, tricks, and edge cases.
-All you need is a Github account; you don't need to learn Sphinx/ReStructuredText markup or Git.
-
-If you have wishes for the documentation please add it [here](Documentation-Wish-list).
-
-Thank you for your contributions!
+This Wiki is in the process of being removed. Any information that was here, if still relevant, has been merged into the existing documentation in the Administration Manual. Any information that appeared no longer relevant has been deleted. 
+If you have any questions, please contact support at ownCloud dot com.
 
 # How-Tos
 
