@@ -16,19 +16,6 @@ systems:
 - SQLite
 - Oracle
 
-SQLite is not supported in the Enterprise edition, and is not recommended 
-except for systems with very light workloads, and for testing ownCloud.
-
-We are using the `doctrine database abstraction layer`_ and schema evolution 
-with a `MDB2 Schema`_ based table description in XML.
-
-.. _doctrine database abstraction layer: 
-   http://www.doctrine-project.org/projects/dbal.html
-
-.. _MDB2 Schema: 
-   https://raw2.github.com/pear/MDB2_Schema/master/docs/
-   xml_schema_documentation.html
-
 Using MariaDB/MySQL instead of SQLite
 -------------------------------------
 
