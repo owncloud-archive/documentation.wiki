@@ -1,9 +1,0 @@
-Help create the giant awesome ownCloud FAQ! This is a functional guide to help people find the information they want, because ownCloud is getting so big and so full of features. So we need a plain language guide to help people find things. For example:
-
-How do I transfer files from one user to another? See https://doc.owncloud.com/server/9.0/admin_manual/configuration_files/file_sharing_configuration.html#transferring-files-to-another-user
-
-How do I deal with problems caused by using self-signed SSL certificates? See https://doc.owncloud.org/server/9.0/admin_manual/configuration_server/occ_command.html#security
-
-Help! I'm the admin and I lost my password! What do I do now! See https://doc.owncloud.org/server/9.0/admin_manual/configuration_user/reset_admin_password.html
-
-Tips for occ on shared hosting https://github.com/owncloud/documentation/wiki/Tips-for-occ-on-shared-hosting
