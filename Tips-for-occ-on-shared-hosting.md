@@ -1,4 +1,4 @@
-Using owncloud console (occ) on shared hosting webspaces wich provide only a shell in chroot environment.
+Using owncloud console (occ) on shared hosting webspaces which provide only a shell in chroot environment.
 
 ## Actual behaviour
 
