@@ -37,15 +37,6 @@ Other performance improvements
 MySQL: compare https://tools.percona.com/wizard to your current settings
 MariaDB: https://mariadb.com/kb/en/optimization-and-tuning/
 
-Problems
-^^^^^^^^
-
-When ORA-56600 occurs (Oracle Bug 8467564) set this php.ini setting:
-`oci8.statement_cache_size=1000`, see `oracle forum discussion`_
-
-.. _oracle forum discussion: 
-   https://community.oracle.com/message/3468020#3468020
-
 Web server Tips
 ===============
 
