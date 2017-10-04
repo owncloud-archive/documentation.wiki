@@ -19,7 +19,3 @@ Thank you for your contributions!
 # How-Tos
 
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
-
-# Tips & Tricks
-
-- [Connection Timeouts on Desktop Client](Connection-Timeouts-on-Desktop-Client)
