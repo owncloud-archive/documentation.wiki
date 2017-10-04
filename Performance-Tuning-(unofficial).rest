@@ -40,17 +40,6 @@ MariaDB: https://mariadb.com/kb/en/optimization-and-tuning/
 Web server Tips
 ===============
 
-PHP safe mode
--------------
-
-PHP safe mode has to be turned off. It is deprecated and has been removed in 
-newer PHP versions. Verify its status with a phpinfo, and look for 
-``safe_mode 
-on/off``. If it is on, then add this line to ``php.ini`` to turn it off::
-
- safe_mode = Off
-
-
 Enable the SPDY / HTTP/2 protocol
 ----------------------------------
 
