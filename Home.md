@@ -19,7 +19,6 @@ Thank you for your contributions!
 
 # How-Tos
 
-- [Using self signed SSL certificates with ownCloud](Using-self-signed-SSL-certificates-with-ownCloud)
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
 - [Using the Contacts App in ownCloud 9.0](Using-the-Contacts-App-in-ownCloud-9.0)
 
