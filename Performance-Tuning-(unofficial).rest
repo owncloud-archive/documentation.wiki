@@ -50,18 +50,6 @@ Other performance improvements
 MySQL: compare https://tools.percona.com/wizard to your current settings
 MariaDB: https://mariadb.com/kb/en/optimization-and-tuning/
 
-Oracle Database
----------------
-
-Usage scenario: Existing enterprise installations. Only core apps are supported 
-and tested. Not recommended because it involves compiling the oci8
-
-Other performance improvements
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-http://de.slideshare.net/cjorcl/best-practices-php-and-the-oracle-database and 
-ask your DBA.
-
 Problems
 ^^^^^^^^
 
