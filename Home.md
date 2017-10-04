@@ -14,7 +14,6 @@ Thank you for your contributions!
 
 - [Large file uploads (16GB with nginx)](Uploading-files-up-to-16GB)
 - [Univention Corporate Server](UCS-Installation)
-- [Notes for alternate Web servers](Alternate-Web-server-notes)
 
 # How-Tos
 
