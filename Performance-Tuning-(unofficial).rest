@@ -50,18 +50,6 @@ Other performance improvements
 MySQL: compare https://tools.percona.com/wizard to your current settings
 MariaDB: https://mariadb.com/kb/en/optimization-and-tuning/
 
-Postgresql
-----------
-
-Alternative to MariaDB/MySQL. Used in production by a few core developers.
-
-Requires at least Postgresql 9.0
-
-Other performance improvements
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-See http://wiki.postgresql.org/wiki/Performance_Optimization
-
 Oracle Database
 ---------------
 
