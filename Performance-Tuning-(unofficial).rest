@@ -44,16 +44,6 @@ already running on
 SQLite then it is possible to convert to MySQL or MariaDB using the steps 
 provided in the documentation.
 
-Improve slow performance with MySQL on Windows
-----------------------------------------------
-
-On Windows hosts running MySQL on the same system changing the parameter 
-``dbhost`` in your ``config/config.php``
-from ``localhost`` to ``127.0.0.1`` could improve the page loading time.
-
-See also `this forum thread 
-<https://forum.owncloud.org/viewtopic.php?f=17&t=7559>`_.
-
 Other performance improvements
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
