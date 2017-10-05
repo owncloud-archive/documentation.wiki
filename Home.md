@@ -1,11 +1,6 @@
-ownCloud documentation wiki
+ownCloud Wiki
 ===========================
 
-**This Wiki is in the process of being closed.**
-
-Any information that was here, if still relevant, has been merged into the existing documentation in the Administration Manual. Any information that appeared no longer relevant has been deleted. 
-If you have any questions, please contact support@ownCloud.com.
-
-# How-Tos
+# Interesting Projects with ownCloud
 
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
