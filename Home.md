@@ -1,7 +1,7 @@
-# ownCloud Wiki
+# ownCloud Wiki
 
-## Raspberry Pi
+## Interesting Projects with ownCloud
 
-### Interesting Projects with ownCloud
+### Raspberry Pi
 
 - [Shell script for installing Owncloud on the Raspberry Pi](Shell-script-for-installing-Owncloud-on-the-Raspberry-Pi)
