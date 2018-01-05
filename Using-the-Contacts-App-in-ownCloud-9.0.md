@@ -1,1 +1,0 @@
-https://doc.owncloud.org/server/9.0/user_manual/pim/contacts.html points here in an endless loop
